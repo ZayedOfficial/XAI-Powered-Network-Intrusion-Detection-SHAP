@@ -13,7 +13,7 @@ title: "XAI-IDS: Explainable AI-Powered Network Intrusion Detection"
 version: "1.0.0"
 date-released: "2025-07-01"
 license: MIT
-repository-code: "https://github.com/YOUR_USERNAME/XAI-IDS"
+repository-code: "https://github.com/ZayedOfficial/XAI-Powered-Network-Intrusion-Detection-SHAP"
 preferred-citation:
   type: conference-paper
   authors:

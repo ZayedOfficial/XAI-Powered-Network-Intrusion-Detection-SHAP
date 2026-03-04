@@ -53,8 +53,8 @@ XAI-IDS/
 
 ### 2. Clone Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/XAI-IDS.git
-cd XAI-IDS
+git clone https://github.com/ZayedOfficial/XAI-Powered-Network-Intrusion-Detection-SHAP.git
+cd XAI-Powered-Network-Intrusion-Detection-SHAP
 ```
 
 ### 3. Install Dependencies
