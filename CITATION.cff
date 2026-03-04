@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Ur Rehman"
+    given-names: "Zayed"
+    affiliation: "VIT-AP University, Andhra Pradesh, India"
+    email: "zayed.22mis7073@vitapstudent.ac.in"
+  - family-names: "Santhadevi"
+    given-names: "D"
+    affiliation: "VIT-AP University, Andhra Pradesh, India"
+    email: "santhadevi.d@vitap.ac.in"
+title: "XAI-IDS: Explainable AI-Powered Network Intrusion Detection"
+version: "1.0.0"
+date-released: "2025-07-01"
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/XAI-IDS"
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: "Ur Rehman"
+      given-names: "Zayed"
+    - family-names: "Santhadevi"
+      given-names: "D"
+  title: "Intrusion Detection Revolution Unveiled: Random Forest Mastery on CICIDS-2017 with SHAP Insights and Real-Time Vigilance"
+  collection-title: "2025 16th International Conference on Computing Communication and Networking Technologies (ICCCNT)"
+  year: 2025
+  publisher:
+    name: "IEEE"
+  conference:
+    name: "16th International Conference on Computing Communication and Networking Technologies (ICCCNT)"
+    location: "IIT Indore, India"
+    date-start: "2025-07-06"
+    date-end: "2025-07-11"

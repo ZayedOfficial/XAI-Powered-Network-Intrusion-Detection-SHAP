@@ -1,0 +1,56 @@
+# ============================================================
+# XAI-IDS .gitignore
+# ============================================================
+
+# ----- Large Data Files (exclude) -----
+*.pkl
+*.h5
+*.zip
+*.arff
+*.csv
+*.txt
+!requirements.txt
+
+# ----- Dataset directories -----
+data/
+CICIDS-2017/
+
+# ----- Models & Images -----
+# We exclude the actual .pkl models as they are usually large
+# But we keep the directory structure
+models/
+!models/.gitkeep
+images/
+!images/.gitkeep
+
+# ----- Python Artifacts -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ----- Virtual Environments -----
+venv/
+.venv/
+env/
+xai_env/
+
+# ----- IDE & Editor Files -----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----- OS Files -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Logs -----
+*.log
+live_detection.log
