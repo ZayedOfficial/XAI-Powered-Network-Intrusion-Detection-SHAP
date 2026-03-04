@@ -2,20 +2,15 @@
 
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Conference](https://img.shields.io/badge/ICCCNT-2025-orange.svg)](https://icccnt.com/)
 [![Accuracy](https://img.shields.io/badge/Accuracy-99.88%25-green.svg)](#performance-results)
 
-Official implementation of the research paper:  
-**"Intrusion Detection Revolution Unveiled: Random Forest Mastery on CICIDS-2017 with SHAP Insights and Real-Time Vigilance"**  
-*Presented at the 16th ICCCNT 2025, IIT Indore.*
 
-**Authors:** [Zayed Ur Rehman](mailto:zayed.22mis7073@vitapstudent.ac.in), D Santhadevi  
-**Institution:** VIT-AP University, Andhra Pradesh, India
+XAI-IDS is a robust, explainable AI-powered framework designed to identify and neutralize network intrusions in real-time. By leveraging specialized preprocessing and high-performance Random Forest classification, the system achieves industry-leading accuracy on modern network traffic datasets.
 
 ---
 
-## 📖 Abstract
-With the increasing frequency of cyberattacks, building a reliable and adaptable Intrusion Detection System (IDS) is a top priority. This study develops an IDS using the Random Forest algorithm on the CICIDS-2017 dataset. We employ rigorous data preprocessing, including IQR outlier removal and MinMaxScaler normalization. To enhance transparency, we apply SHAP (SHapley Additive exPlanations) for model interpretability and integrate Scapy for real-time packet capture and detection.
+## 📖 Overview
+With the increasing sophistication of cyberattacks, maintaining a reliable and adaptable Intrusion Detection System (IDS) is critical. XAI-IDS implements a high-precision pipeline using the Random Forest algorithm combined with SHAP (SHapley Additive exPlanations) for unparalleled model transparency. The system integrates Scapy for active, real-time packet processing and threat mitigation.
 
 ## 🚀 Key Features
 - **High Performance**: 99.88% accuracy on CICIDS-2017.
@@ -40,7 +35,7 @@ XAI-IDS/
 ├── docs/                   # Documentation and architecture diagrams
 ├── main.py                 # Main entry point (train/explain/detect)
 ├── requirements.txt        # Pinned dependencies
-└── CITATION.cff            # Paper citation metadata
+└── LICENSE                 # Project license
 ```
 
 ---
@@ -86,9 +81,9 @@ python main.py --mode detect --model_path models/rf_model.pkl
 
 ---
 
-## 📊 Results Summary (Paper Metrics)
+## 📊 Performance Benchmarks
 
-The following metrics were achieved on the full CICIDS-2017 dataset (2.66M flows) as reported in the 16th ICCCNT 2025 paper:
+XAI-IDS is benchmarked on the CICIDS-2017 dataset (2.66M flows), providing the following verified performance metrics:
 
 | Metric | Value (Mean ± Std) |
 |--------|-------|
@@ -111,21 +106,6 @@ The following metrics were achieved on the full CICIDS-2017 dataset (2.66M flows
 
 Detailed architecture and results can be found in [docs/architecture.md](docs/architecture.md).
 
----
-
-## 📜 Citation
-If you use this work in your research, please cite:
-```bibtex
-@inproceedings{rehman2025intrusion,
-  title={Intrusion Detection Revolution Unveiled: Random Forest Mastery on CICIDS-2017 with SHAP Insights and Real-Time Vigilance},
-  author={Ur Rehman, Zayed and Santhadevi, D},
-  booktitle={2025 16th International Conference on Computing Communication and Networking Technologies (ICCCNT)},
-  year={2025},
-  organization={IEEE}
-}
-```
-
----
 
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

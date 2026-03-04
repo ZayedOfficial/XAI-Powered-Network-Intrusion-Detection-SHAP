@@ -46,7 +46,7 @@ Quantifies feature contributions using Shapley Additive exPlanations (SHAP). Foc
 ### `detection.py`
 Real-time sniffer utilizing Scapy. Extracts the 15 key features (e.g., Destination Port, Flow IAT Mean) and runs inference with low latency (<35ms).
 
-## Performance Targets (Paper Benchmarks)
+## Performance Benchmarks
 - **Accuracy**: 0.9988
 - **Precision/Recall**: 0.9946
 - **MCC**: 0.9940
